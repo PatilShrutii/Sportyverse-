@@ -1,0 +1,6 @@
+@SportyverseLogger_HostAddress = http://localhost:5182
+
+GET {{SportyverseLogger_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

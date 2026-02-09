@@ -1,0 +1,7 @@
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.csproj.AssemblyReference.cache
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.GeneratedMSBuildEditorConfig.editorconfig
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.AssemblyInfoInputs.cache
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.AssemblyInfo.cs
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.csproj.CoreCompileInputs.cache
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.MvcApplicationPartsAssemblyInfo.cs
+D:\SportyVerse\sportyverse\logger-service\SportyverseLogger\obj\Debug\net8.0\SportyverseLogger.MvcApplicationPartsAssemblyInfo.cache
